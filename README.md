@@ -4,12 +4,6 @@ Este repositório apresenta o desenvolvimento de fluxos para consumo, tratamento
 O objetivo principal é demonstrar a automação de processos de ingestão (Data Ingestion) e a transformação de dados semiestruturados para formatos prontos para análise.
 
 ## Stack Técnica
-* **Requests:** 
-* **Pandas:** 
-* **Streamlit:** 
-* **Tqdm:** 
-
-## Stack Técnica
 * **Requests (Lib):** Consumo de APIs REST e manipulação de requisições HTTP.
 * **Pandas (Lib):** Manipulação de dados, conversão de JSON para DataFrames e exportação para CSV.
 * **Streamlit (Framework):** Framework para criação de interface web interativa.
